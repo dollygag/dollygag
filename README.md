@@ -1,7 +1,7 @@
- **hii, call me dolly or delilah!** ![image](https://64.media.tumblr.com/d04fceb59e3abb0f01eafddf57b0e36e/e03f0b44d5683015-be/s75x75_c1/fb76544071b2383c42672f25292b912c306cbecc.gifv)
+ **hii, call me dolly!** ![image](https://64.media.tumblr.com/d04fceb59e3abb0f01eafddf57b0e36e/e03f0b44d5683015-be/s75x75_c1/fb76544071b2383c42672f25292b912c306cbecc.gifv)
  > mainly a ponytown info page btw!
 
-![image](https://64.media.tumblr.com/c5c2465e93c445a17a7e54f9cfffab13/96872098c3c5a16a-9c/s400x600/3727757289db4f3530b0bb299adb8e21d5a289c8.gifv)
+![image](https://64.media.tumblr.com/cc0781e3d7ead4aaae86ba49930af2e3/05d5b7a391f032d5-7d/s1280x1920/fe86402d502a72cd875f9b41763c41bd82ab74e0.pnj)
 
 just an adhd hyperfemme loser who loves strawberries and pink!
 
@@ -12,12 +12,14 @@ main interests: transformers, wonderland.jar, crk, dandys world
 > c+h and int please!! ![image](https://64.media.tumblr.com/fc424449806a400e43a8ee97326a38d0/3c0f8e8f1373e1ad-3f/s75x75_c1/88b94721e78e7227387032cfba11bb5ad8fff2b4.gifv)
 
 
-![image](https://64.media.tumblr.com/c5c2465e93c445a17a7e54f9cfffab13/96872098c3c5a16a-9c/s400x600/3727757289db4f3530b0bb299adb8e21d5a289c8.gifv)
+![image](https://64.media.tumblr.com/cc0781e3d7ead4aaae86ba49930af2e3/05d5b7a391f032d5-7d/s1280x1920/fe86402d502a72cd875f9b41763c41bd82ab74e0.pnj)
 
-𝗱𝗻𝗶! under 15 unless friend, proshippers, darkshippers, bigots, toxic people, illness fakers, basic dni criteria :P
+𝗱𝗻𝗶! under 15 unless friend, basic dni criteria, proshippers, darkshippers, illness fakers :P
 
 𝗯𝘆𝗶! i'm rlly shy around strangers so it might be hard for me to get a convo going, and i often miss messages so whisper it to me so i do see it!
 
-![experiments](https://komarev.com/ghpvc/?username=dollygag&color=ff69b4&style=plastic&label=EXPERIMENTS)
+![૮₍ ´ ꒳ `₎ა ~ 🍓˚˖𓍢ִ](https://komarev.com/ghpvc/?username=dollygag&color=ff69b4&style=plastic&label=EXPERIMENTS)
 
 ![image](https://64.media.tumblr.com/8aabcfd744456e7bf1385466623bbdc9/223125506f84d9ab-d6/s100x200/14ad429fafc3b454e63969c0708b60e988fc4d5e.gifv) ![image](https://64.media.tumblr.com/1cdc8cd717d3456f7f72e660a141edde/bea578ccfee15413-02/s100x200/630bccc9944c5e6d7fe78812c8dfa7be3d48c5de.pnj) ![image](https://64.media.tumblr.com/9d2994a9c3a2d6cbdb14288aff72673a/c1a450bfe8687ea9-a7/s100x200/0666425e75975bd8195dbbb4a8b9a4919cb7fc97.pnj) ![image](https://64.media.tumblr.com/cc48125e658008761381e8e0862d5a9a/10d4e0a28929c960-06/s100x200/56fc5a9549db77fddcfac9056686f83974d9dddb.gifv) ![image](https://64.media.tumblr.com/add1b6fbf8e939a1de1511eb26dc9c9c/12714a110d5bbf1e-0a/s250x400/b545c52e70c348876420731effb9ed9318f38d2e.pnj)
+
+GRAPHIC CREDS: @feimingo on tumblr for strawberry divider
