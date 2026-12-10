@@ -18,7 +18,7 @@ main interests: transformers, wonderland.jar, crk, dandys world
 
 𝗯𝘆𝗶! i'm rlly shy around strangers so it might be hard for me to get a convo going, and i often miss messages so whisper it to me so i do see it!
 
-![title](https://komarev.com/ghpvc/?username=dollygag&color=ff69b4&style=plastic&label=૮₍ ^ ꒳ ^₎ა ~ 🍓˚˖𓍢ִ)
+![title](https://komarev.com/ghpvc/?username=dollygag&color=ff69b4&style=plastic&label=Ი⑅𐑼 ~🍓₊˚)
 
 ![image](https://64.media.tumblr.com/6be26a12db24049da173f3f72f204327/90cf43bf4b7e37c0-00/s75x75_c1/3e979dd4168b981737393301a5f88ebfdeaa2d65.gifv) ![image](https://64.media.tumblr.com/e0cf8766cab07b60ce0238f63e10df0e/90cf43bf4b7e37c0-f6/s100x200/99326a22c5c2816cbbbc0178e0c4745ae8f3c6ff.gifv) ![image](https://64.media.tumblr.com/506c0ee3a49b78ce80d4321b87692dc0/90cf43bf4b7e37c0-e3/s100x200/5a63c37b6d873ceb5dd13a4140ed8993194d1c24.gifv) ![image](https://64.media.tumblr.com/dcd0613739b7d554dbefc48a630be022/90cf43bf4b7e37c0-d8/s75x75_c1/9bee19a34ee7188594ac508469921ffaf9ab6632.jpg)
 
