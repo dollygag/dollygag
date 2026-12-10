@@ -9,7 +9,7 @@ just an adhd hyperfemme loser who loves strawberries and pink!
 
 main interests: transformers, wonderland.jar, crk, dandys world
 
-> c+h and int please!! ![image](https://64.media.tumblr.com/fc424449806a400e43a8ee97326a38d0/3c0f8e8f1373e1ad-3f/s75x75_c1/88b94721e78e7227387032cfba11bb5ad8fff2b4.gifv)
+> c+h and int please!! ![image](https://64.media.tumblr.com/79738beafbaff3fb630db0faa78b1470/cae2d027b3f909d8-4c/s75x75_c1/fb60f5dfc90f2ae76c88003f9499be6d5bb69a6e.gifv)
 
 
 ![image](https://64.media.tumblr.com/cc0781e3d7ead4aaae86ba49930af2e3/05d5b7a391f032d5-7d/s1280x1920/fe86402d502a72cd875f9b41763c41bd82ab74e0.pnj)
