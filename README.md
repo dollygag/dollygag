@@ -3,3 +3,9 @@
 𝗱𝗻𝗶! under 15 unless friend, basic dni criteria, proshippers, darkshippers, illness fakers :P
 
 𝗯𝘆𝗶! i'm rlly shy around strangers so it might be hard for me to get a convo going, and i often miss messages so whisper it to me so i do see it!
+
+
+
+SPREADING AWARENESS IF YOU ARE IN THE CRK ON PONYTOWN AREA, PLEASE READ ALL THIS REGARDING LumineSyrupCookie / SHADOWMlLKCOOKIE / ShadowNightLive
+
+https://linktr.ee/healthychaos
