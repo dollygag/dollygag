@@ -8,6 +8,6 @@
 
 **SPREADING AWARENESS!!!**
 
-*IF YOU ARE IN THE CRK ON PONYTOWN AREA, PLEASE READ ALL THIS REGARDING* ***LumineSyrupCookie / SHADOWMlLKCOOKIE / ShadowNightLive***
+*IF YOU ARE IN THE CRK AREA ON PONYTOWN, PLEASE READ ALL THIS REGARDING* ***LumineSyrupCookie / SHADOWMlLKCOOKIE / ShadowNightLive***
 
 https://linktr.ee/healthychaos
